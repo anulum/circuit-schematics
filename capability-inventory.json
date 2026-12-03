@@ -1,0 +1,12 @@
+{
+  "capabilities": [],
+  "claims": [],
+  "evidence_maturity": "architecture_only",
+  "lifecycle": "local_scaffold",
+  "qualified_owned_schema_ids": [],
+  "repository_name": "CIRCUIT-SCHEMATICS",
+  "source_metadata": {
+    "path": "repository-domain.json",
+    "sha256": "7975ae715577ddeb0ba7f541d18b4065fef5c72f47fa000e5d7ae02884c23226"
+  }
+}
