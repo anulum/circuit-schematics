@@ -22,7 +22,7 @@ CIRCUIT-SCHEMATICS — repository foundation
 
 ## Capability milestones
 
-1. **The six planned v1 record schemas with golden fixtures** (`sheet_graph`, `compiled_netlist`, `power_tree_budget`, `diagnostic_and_isolation_binding`, `erc_report`, `eda_interchange_bundle`).
+1. **The seven planned v1 record schemas with golden fixtures** (`sheet_graph`, `compiled_netlist`, `power_tree_budget`, `diagnostic_and_isolation_binding`, `erc_report`, `eda_interchange_bundle`, `simulation_projection`).
 2. **The sheet-graph compiler and the canonical netlist digest**, with `KiCad` schematic exchange in a separate process and a round-trip digest proof.
 3. **Electrical rule checks.** They cover:
    - pin contention;

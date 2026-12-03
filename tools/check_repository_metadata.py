@@ -22,7 +22,7 @@ PROFILE_SHA256 = "f453a70eae008c41f8d26a1f495ec3636f64739bcedb9caac0bdf877430090
 STANDARD_SHA256 = "8421674a61444474447fad2f4d2bfc54dc5a1ea12ae988785e57dbcab385938c"
 LOCK_SHA256 = "17a45f6dbdcc55280626c173b5bcdf7ea5728afceea8dde8c1aa8c836081c4ab"
 MAX_INPUT_BYTES = 1_048_576
-#: The six record schemas this repository plans to own and byte-host, in contract order.
+#: The seven record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
     "circuit_schematics.sheet_graph.v1",
     "circuit_schematics.compiled_netlist.v1",
@@ -30,6 +30,7 @@ PLANNED_OWNED_SCHEMA_IDS = (
     "circuit_schematics.diagnostic_and_isolation_binding.v1",
     "circuit_schematics.erc_report.v1",
     "circuit_schematics.eda_interchange_bundle.v1",
+    "circuit_schematics.simulation_projection.v1",
 )
 
 

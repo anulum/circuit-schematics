@@ -13,7 +13,7 @@ CIRCUIT-SCHEMATICS — repository foundation
 This checkout's repository foundation is under qualification. Another repository's tests or coverage do not qualify it.
 
 **Not qualified here:**
-- any of the six schematic record schemas;
+- any of the seven schematic record schemas;
 - netlist compilation, electrical rule, power-tree, isolation or interchange checks;
 - any schematic design or board.
 

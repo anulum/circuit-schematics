@@ -29,7 +29,8 @@ Foundation qualification is in progress.
 | Power-tree budget | Rail voltages, worst-case currents, efficiency, dissipation, ripple ceilings, brown-out thresholds and sequencing | A monotonic sequencing graph, and budgets that close for every rail |
 | Diagnostic and isolation binding | Isolation domains, and diagnostic channels with observable, SI unit, range, transducer revision, calibration validity, timestamp source and uncertainty | Explicit domain boundaries and complete channel metadata; no channel without a unit and an uncertainty |
 | Electrical rule check report | Pin contention, floating safety and interlock pins, isolation-barrier breaches and derating violations | A rule-set version and every violation and warning, with a verdict |
-| EDA interchange bundle | `KiCad` schematic, EDIF and SPICE netlist exchange | The canonical graph digest unchanged after the round trip |
+| EDA interchange bundle | `KiCad` schematic and EDIF exchange | The canonical graph digest unchanged after the round trip |
+| Simulation projection | One-way SPICE or Verilog-A deck from the compiled netlist, isolation binding and model bindings | Never imported back; the electrical-equivalence digest is unchanged under non-electrical edits and pin reversals within a swap group declared by the instance's symbol, and changes under electrical edits |
 
 ## Licence isolation
 
@@ -44,6 +45,7 @@ Foundation qualification is in progress.
 - `circuit_schematics.diagnostic_and_isolation_binding.v1`
 - `circuit_schematics.erc_report.v1`
 - `circuit_schematics.eda_interchange_bundle.v1`
+- `circuit_schematics.simulation_projection.v1`
 
 These are planned identifiers. None of them is registered or qualified here.
 

@@ -11,7 +11,8 @@
     "circuit_schematics.power_tree_budget.v1",
     "circuit_schematics.diagnostic_and_isolation_binding.v1",
     "circuit_schematics.erc_report.v1",
-    "circuit_schematics.eda_interchange_bundle.v1"
+    "circuit_schematics.eda_interchange_bundle.v1",
+    "circuit_schematics.simulation_projection.v1"
   ],
   "qualified_owned_schema_ids": [],
   "repository_name": "CIRCUIT-SCHEMATICS",

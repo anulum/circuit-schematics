@@ -39,7 +39,8 @@ This checkout contains repository validation tooling and documentation only. Ful
 | Power-tree budget | Per rail: voltage, worst-case current, efficiency, dissipation, ripple ceiling and brown-out threshold, with a monotonic power-sequencing graph |
 | Diagnostic and isolation binding | Galvanic and optical isolation domains, and each diagnostic channel's observable, SI unit, range, transducer revision, calibration validity, timestamp source and uncertainty |
 | Electrical rule check report | Pin contention, floating safety and interlock pins, isolation-barrier breaches and parts used beyond unqualified derating |
-| EDA interchange bundle | Lossless `KiCad` schematic, EDIF and SPICE netlist exchange, with a canonical graph digest that must survive the round trip |
+| EDA interchange bundle | Lossless `KiCad` schematic and EDIF exchange, with a canonical graph digest that must survive the round trip |
+| Simulation projection | A one-way SPICE or Verilog-A deck compiled from the netlist and never imported back as schematic source; its electrical-equivalence digest stays the same under non-electrical edits and changes under electrical ones |
 
 **Static imports:** only Circuit Core and Circuit Technology.
 
@@ -56,7 +57,7 @@ This checkout contains repository validation tooling and documentation only. Ful
 - It feeds:
   - the compiled netlist, isolation domains and power tree to Circuit PCB;
   - the compiled netlist to Circuit Assembly for the fabrication test-netlist equivalence proof;
-  - SPICE netlists to Circuit Analog and Circuit Mixed-Signal;
+  - one-way SPICE and Verilog-A simulation projections to Circuit Analog and Circuit Mixed-Signal;
   - power sequencing and diagnostic channels to Circuit Lab for bring-up.
 
 **Explicit non-claims and operating boundaries:**
