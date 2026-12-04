@@ -15,3 +15,7 @@ CIRCUIT-SCHEMATICS — repository foundation
 Repository foundation and validation tooling are being prepared. There is no released package, schematic compiler, electrical rule checker, power-tree budgeter, qualified record schema, schematic design or hosted service.
 
 The planned record set now has seven schemas. It adds `circuit_schematics.simulation_projection.v1`, a one-way SPICE or Verilog-A projection that is never imported back as schematic source. The EDA interchange bundle covers bidirectional schematic formats only, because a SPICE deck cannot carry a schematic round trip.
+
+### Changed
+
+- The development dependencies move to their newest releases: the development lock moves coverage to 7.18.0, cyclonedx-bom to 9.0.2, griffelib to 2.4.1, markdown to 3.11.4, mkdocs-material to 9.8.2, mkdocstrings to 1.0.8, mkdocstrings-python to 2.0.11, packaging to 26.4, pytest to 9.2.0, pyyaml to 6.0.4, reuse to 6.3.0, ruff to 0.17.6, types-jsonschema to 4.26.0.20261006, types-markdown to 3.11.4.20261128, types-pyyaml to 6.0.12.20261122, uv to 0.13.13 and zizmor to 1.33.1; the rejection lock moves coverage to 7.18.0; the workflows pin astral-sh/setup-uv at v10.4.2; CI installs uv 0.13.13, the locked version. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
