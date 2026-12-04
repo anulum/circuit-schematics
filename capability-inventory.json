@@ -2,11 +2,11 @@
   "capabilities": [],
   "claims": [],
   "evidence_maturity": "architecture_only",
-  "lifecycle": "local_scaffold",
+  "lifecycle": "public_repository",
   "qualified_owned_schema_ids": [],
   "repository_name": "CIRCUIT-SCHEMATICS",
   "source_metadata": {
     "path": "repository-domain.json",
-    "sha256": "05cf5b338b99673c2e58aa419f1145bcf0ab98552ff38bdfd83994db6e0d2a84"
+    "sha256": "0b71ddfb3f5e8e4337a5d23379b30935033d5a506bef15e5c4e2170cfd3df860"
   }
 }

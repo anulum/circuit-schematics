@@ -10,6 +10,11 @@ CIRCUIT-SCHEMATICS — repository foundation
 
 # Circuit Schematics
 
+[![Repository correctness](https://github.com/anulum/circuit-schematics/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/anulum/circuit-schematics/actions/workflows/ci.yml)
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/anulum)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-anulum-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/anulum)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
+
 Circuit Schematics is being built to turn a board design into one checkable circuit, deterministically and without machine learning in any decision. It covers:
 
 - hierarchical schematic sheets;
@@ -18,6 +23,8 @@ Circuit Schematics is being built to turn a board design into one checkable circ
 - explicit isolation domains and diagnostic channels;
 - electrical rule checks;
 - lossless exchange with schematic tools.
+
+Circuit Schematics is part of the **SC Neuromorphic Computing Systems** group (SC-NEUROMORPHIC-COMPUTING-SYSTEMS). The [group and project map](https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md) shows the whole programme and where this repository sits in it.
 
 This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed schematic compiler, electrical rule checker, power-tree budgeter or qualified record schema.
 
