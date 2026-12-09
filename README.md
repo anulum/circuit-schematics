@@ -20,6 +20,7 @@ CIRCUIT-SCHEMATICS — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/circuit-schematics)](https://api.reuse.software/info/github.com/anulum/circuit-schematics)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17619/badge)](https://www.bestpractices.dev/projects/17619)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985447.svg)](https://doi.org/10.5281/zenodo.24985447)
 
 Circuit Schematics is being built to turn a board design into one checkable circuit, deterministically and without machine learning in any decision. It covers:
 
@@ -112,7 +113,7 @@ None of the planned record schemas is registered or qualified by this foundation
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a schematic sign-off, an isolation certificate or a built board.
 
 ## Licence
