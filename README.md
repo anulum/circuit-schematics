@@ -40,6 +40,7 @@ Circuit Schematics is part of the **SC Neuromorphic Computing Systems** group (S
 This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed schematic compiler, electrical rule checker, power-tree budgeter or qualified record schema.
 
 **What does not exist yet:**
+
 - a sheet-graph or netlist compiler;
 - an electrical rule checker or a power-tree budgeter;
 - an isolation or diagnostic binding checker;
@@ -71,6 +72,7 @@ This checkout contains repository validation tooling and documentation only. Ful
 | Circuit Power And Interlocks | interlock, veto, high-voltage, cryogenic, RF and bio-signal circuit specifications that a schematic instantiates |
 
 **Capability registration and handoffs:**
+
 - It registers its tool-profile manifest with Circuit Core.
 - It feeds:
   - the compiled netlist, isolation domains and power tree to Circuit PCB;
@@ -79,6 +81,7 @@ This checkout contains repository validation tooling and documentation only. Ful
   - power sequencing and diagnostic channels to Circuit Lab for bring-up.
 
 **Explicit non-claims and operating boundaries:**
+
 - Every compilation and rule check is deterministic and uses no machine learning.
 - `KiCad` (`GPL-3.0`) executes strictly as a separate child process over file boundaries.
 - A passing electrical rule check is not a working board.
@@ -87,6 +90,7 @@ This checkout contains repository validation tooling and documentation only. Ful
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -101,6 +105,7 @@ Metadata declares architecture-only maturity with empty implemented domain capab
 ## Intended evidence
 
 Every future domain artefact will carry:
+
 - the platform's common provenance envelope;
 - its source and environment digests;
 - its confidentiality compartment;
@@ -113,6 +118,7 @@ None of the planned record schemas is registered or qualified by this foundation
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a schematic sign-off, an isolation certificate or a built board.
 
@@ -146,6 +152,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). Hardware design files, su
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

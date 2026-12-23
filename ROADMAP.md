@@ -13,6 +13,7 @@ CIRCUIT-SCHEMATICS — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -32,12 +33,14 @@ CIRCUIT-SCHEMATICS — repository foundation
 4. **Power-tree and diagnostic checks.** These are the rail budgets, monotonic sequencing, and diagnostic channels with units, calibration validity and uncertainty.
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - isolation certification, by an accredited laboratory;
 - the first hardware design file, which brings the CERN-OHL-S-2.0 licence text and its REUSE annotations;
 - public activation and release.

@@ -10,7 +10,7 @@ CIRCUIT-SCHEMATICS — repository foundation
 
 # Support
 
-For questions about project scope, licensing or contributions, contact Miroslav Šotek, ANULUM, at protoscience@anulum.li.
+For questions about project scope, licensing or contributions, contact Miroslav Šotek, ANULUM, at <protoscience@anulum.li>.
 
 The repository foundation is under construction. There is no released package, schematic verification service, installation support commitment or qualified schematic flow. Do not rely on planned records for a connectivity, power-sequencing, isolation or safety decision.
 

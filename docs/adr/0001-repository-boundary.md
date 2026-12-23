@@ -23,6 +23,7 @@ They are all visible in the schematic, if the schematic is the one checked sourc
 ## Decision
 
 **What Circuit Schematics owns:**
+
 - sheet graph;
 - compiled netlist;
 - power-tree budget;
@@ -48,6 +49,7 @@ They are all visible in the schematic, if the schematic is the one checked sourc
 **What it cannot qualify:** unimplemented schemas, compilers, rule checkers, designs or boards.
 
 **Architectural consequences:**
+
 - The compiled netlist digest is the one connectivity reference for every later stage.
 - `KiCad` runs strictly in a separate process.
 - Schematic sheets take the CERN-OHL-S-2.0 licence when they are added.

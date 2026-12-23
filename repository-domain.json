@@ -18,10 +18,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "CIRCUIT-SCHEMATICS",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "953c6e10c691f6a1bbc820ba23c91dcfebfb5f0f006b18f0b194d4877898a895",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "71ae0aa59c274eb1f0daf38f54bde7b47f9cb149df2989fe19b41f1e8d900e6b",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",

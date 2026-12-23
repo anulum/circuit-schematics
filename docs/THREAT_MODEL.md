@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - schematic files from design tools;
 - EDIF and SPICE netlists;
 - part records, symbols and derating profiles from Circuit Components.
 
 They grant no authority to:
+
 - release a netlist to layout or fabrication without approval;
 - claim an isolation or safety certification;
 - link `GPL` schematic tools in-process or spend.

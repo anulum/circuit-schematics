@@ -13,6 +13,7 @@ CIRCUIT-SCHEMATICS — repository foundation
 This checkout's repository foundation is under qualification. Another repository's tests or coverage do not qualify it.
 
 **Not qualified here:**
+
 - any of the seven schematic record schemas;
 - netlist compilation, electrical rule, power-tree, isolation or interchange checks;
 - any schematic design or board.
@@ -20,6 +21,7 @@ This checkout's repository foundation is under qualification. Another repository
 ## Maintained scope
 
 The Python repository controls and their dedicated tests are enrolled in:
+
 - Ruff linting and formatting;
 - strict mypy;
 - native NumPy-style documentation;
@@ -44,6 +46,7 @@ The Python repository controls and their dedicated tests are enrolled in:
 - **Workflows.** A static workflow policy check is not hosted execution.
 
 **The maintained repository controls do not establish:**
+
 - domain correctness or schematic sign-off;
 - a release or DOI;
 - hosted acceptance.
